@@ -75,13 +75,6 @@ Contributing to the exploration, evaluation, and development of emerging AI tech
 | 📜 Samsung SWC Professional | Passed on first attempt |
 | 🧠 Samsung AI Evaluation | Scored 80%+ |
 
-## 🔬 Research & Invention
-
-| Research Initiative | Focus Area |
-|:---|:---|
-| **AI Shot Director** | Context-aware pose suggestion and live photo recreation |
-| **On-Device Interactive Form Filling** | Offline document understanding and intelligent form filling |
-| **Lightweight Portrait Photography** | Efficient image processing and computational photography |
 
 ## 💻 Competitive Programming
 
@@ -96,11 +89,10 @@ Contributing to the exploration, evaluation, and development of emerging AI tech
 - **30th Place** — ICPC Asia Dhaka Regional 2022
 - **35th Place** — ICPC Asia Dhaka Regional 2023
 - **30th Place** — BUET IUPC 2023
+- **22th Place** — CUET IUPC 2024
+- **3st Place** — MBSTU CSE Victory Day Contest 2021
 - **1st Place** — MBSTU CSE Victory Day Contest 2020
-- Programming problem setter and contest tester
+- **Problem Setter** - IIUC IUPC 2025
 
 ---
 
-<p align="center">
-  <i>Engineering solutions. Exploring ideas. Driving innovation.</i>
-</p>
