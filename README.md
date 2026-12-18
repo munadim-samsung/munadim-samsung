@@ -69,7 +69,7 @@ Contributing to the exploration, evaluation, and development of emerging AI tech
 |:---|:---|
 | 🌟 SRBD Icon Engineer Award | July–August 2026 |
 | 🎖️ SRBD Spotlight | Q4 2026 |
-| 💡 Samsung A1 Patent | Computational Photography, 2026 |
+| 💡 Samsung A1 Patent | Lightweight and efficient way of Portrait Photography |
 | 🏅 Samsung AIPoC Exhibition 2026 | 6th among 70+ teams |
 | 🏅 Samsung AIPoC Exhibition 2025 | 10th among 65 teams |
 | 📜 Samsung SWC Professional | Passed on first attempt |
